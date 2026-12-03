@@ -5,6 +5,18 @@ class Etudiant:
         self.age = age
 
     def afficher(self):
-        print("Nom :", self.nom)
-        print("Prenom :", self.prenom)
-        print("Age :", self.age)
+        print(self.nom, self.prenom, self.age)
+
+
+etudiants = []
+
+def ajouter_etudiant(etudiant):
+    etudiants.append(etudiant)
+
+def supprimer_etudiant(nom):
+    global etudiants
+    etudiants = [e for e in etudiants if e.nom != nom]
+
+def afficher_etudiants():
+    for e in etudiants:
+        e.afficher()
