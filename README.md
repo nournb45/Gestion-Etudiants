@@ -11,3 +11,6 @@ Application Python pour gérer les étudiants et leurs notes.
 - Python
 - Git
 - GitHub
+  
+## Auteur
+Projet réalisé dans le cadre du TP DevOps.
